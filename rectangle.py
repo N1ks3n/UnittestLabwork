@@ -2,7 +2,7 @@ def area(width, height):
     return width * height
 
 def perimeter(width, height):
-    return 2 * (width + height)
+    return 2 * width + height
 
 if __name__ == "__main__":
     width = float(input("Ширина: "))
